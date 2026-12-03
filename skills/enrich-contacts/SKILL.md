@@ -26,8 +26,32 @@ URLs, and every other data point are **insights** — columns you define once an
    - Custom company questions can cover SAP usage, ISO 13485 certification or current hiring.
      Preserve any time window the user specifies; do not present historical evidence as current.
    - Reuse existing columns — check `compelling_list_insights` before adding duplicates.
+   - Design the column before its first run (see "Designing a custom column" below).
 4. **Research the values** with `compelling_run_insight`. It requires an **explicit scope**: pass `account_ids`/`contact_ids` or a `limit` — there is no "run on everything" default. Credit-spending; offer an estimate first.
 5. **Poll** `compelling_insight_status` (with `wait_seconds`), then **read values** via `compelling_read_list` — ground truth.
+
+## Designing a custom column
+
+A researched column does not change in place: `compelling_update_insight` then creates a new
+column, and researching it is charged again for every record. Get the definition right first.
+
+- **Look for an existing definition.** Check `compelling_list_templates` and
+  `compelling_list_favorite_insights` before writing your own. The built-in template for
+  company register data, for example, already has structured columns for legal form, register
+  number, managing directors and VAT ID.
+- **Finite set of answers: use a choice type.** Shop system, email provider or legal form are
+  `singleChoice` or `multipleChoice` with the complete set of real answers plus "Other".
+- **No option for a missing result.** Leave out "None", "Not found", "Unknown" and "n/a".
+  Research without a result ends as `notFound` and is not charged; a chosen option is. If the
+  absence itself is what the user wants to know, make it a `boolean` column of its own.
+- **No duplicates.** Do not repeat as an option what another column on the list already answers.
+- **`entity` only for open values.** State the exact output format in the question ("Answer
+  only with the VAT ID in the form DE123456789, no other text") and list no example values,
+  because the answer repeats them.
+- **Name the exact entity.** For example "the company that operates {domain} according to its
+  legal notice", so the answer is one value and not a weighing of candidates.
+- **Standard types where they exist.** Accounts: `hqPhone`, `linkedinUrl`, `employees`,
+  `revenue`, `industry`. Contacts: `email`, `personalLinkedin`, `premiumPhoneNumber`.
 
 ## Bringing your own data
 
