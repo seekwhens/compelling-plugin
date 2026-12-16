@@ -30,6 +30,58 @@ This is an [Agent Plugin](https://agent-plugins.org) bundling:
   - `rank-by-icp` — prioritize target companies with explicit, weighted customer-fit criteria
   - `feedback` — report a bug or rough edge from right inside your agent
 
+## Data sources, legal basis and opt-out
+
+Compelling researches companies and their business contacts from public sources: company
+websites, commercial registers, press articles, job postings and public professional profiles
+such as LinkedIn. Customers can also import their own CRM records. Every researched answer comes
+with the URLs it was taken from, a confidence score and a short reason, so each value can be
+traced back to its source.
+
+Contact results contain work data only: name, job title, employer, work e-mail, work phone and
+public LinkedIn profile URL. Premium phone numbers are business mobile numbers (direct dials and
+company mobiles). They are off by default, a workspace turns them on in its settings, and each
+number found costs credits.
+
+Compelling researches on behalf of its customers, who decide which companies and contacts to
+research. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in B2B sales).
+
+If you are listed and want your data removed, e-mail privacy@compelling.ai.
+
+## What the tools can change
+
+These tools change data, share it or reach another tool. All other tools only read:
+
+- **Delete or archive:** `compelling_delete_insight` deletes a research column,
+  `compelling_delete_view` a saved view, `compelling_remove_rows` removes companies or contacts
+  from a list, `compelling_update_list` archives or restores a list, `compelling_archive_routine`
+  archives a routine and `compelling_remove_from_blacklist` takes a domain off the exclusion list.
+- **Overwrite data:** `compelling_run_insight` replaces a column's existing answers when it is
+  run again. `compelling_ingest_records` writes companies, contacts and values supplied by you
+  into a list and overwrites existing answers for those columns. `compelling_update_brain` and
+  `compelling_update_workspace` change the workspace's Brain and settings; Brain changes are
+  saved as a new version that can be restored.
+- **Publish and change access:** `compelling_share_list` creates a public read-only link to a
+  list or turns it off. Contact names and contact details are masked on that link.
+- **Send to other tools:** `compelling_sync_list_to_crm` writes a list's companies and contacts
+  to your connected CRM. `compelling_resolve_held_accounts` decides how held accounts are
+  matched in your CRM and starts that export. `compelling_decide_merge_groups` merges duplicate
+  records in your HubSpot; an accepted merge cannot be undone. `compelling_export_list` creates
+  a file of a list. `compelling_create_outreach_campaign` creates a paused campaign in your
+  connected outreach tool; it never starts sending, you review and start it there.
+- **Send a message:** `compelling_send_feedback` sends your feedback to the Compelling team.
+  `compelling_update_my_settings` changes where elli's proposals reach you (Slack, e-mail).
+- **Create and organize:** `compelling_create_list`, `compelling_list_from_view`,
+  `compelling_copy_rows`, `compelling_add_insight`, `compelling_update_insight`,
+  `compelling_apply_template`, `compelling_set_favorite_insight`, `compelling_save_view`,
+  `compelling_add_to_blacklist`, `compelling_add_storeleads_columns`, `compelling_update_routine`, `compelling_stop_run` and
+  `compelling_set_list_automation` create or change lists, columns, views, exclusions,
+  routines and automations in your workspace.
+- **Spend credits:** `compelling_find_companies`, `compelling_find_contacts`,
+  `compelling_run_insight`, `compelling_rank_list`, `compelling_schedule_insight` (recurring)
+  and automatic research set with `compelling_set_list_automation` use your workspace's credits.
+  `compelling_estimate_credits` shows the cost before a run.
+
 ## Requirements
 
 A [Compelling](https://compelling.ai) account. Reading data is free; sourcing, contact

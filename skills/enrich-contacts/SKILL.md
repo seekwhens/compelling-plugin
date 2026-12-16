@@ -20,7 +20,7 @@ URLs, and every other data point are **insights** — columns you define once an
    - Cap spend with `limit` (accounts processed). Costs 2 credits per contact — offer `compelling_estimate_credits(action='find_contacts')` first.
    - It is asynchronous: pass `wait_seconds`, or long-poll `compelling_contacts_run_status`.
 3. **Define the enrichment column** with `compelling_add_insight` (free — defining a column researches nothing):
-   - Contacts: `email`, `personalLinkedin` (NOT `linkedinUrl` — that is the account-level value), `salutation`, `phoneNumber`, `premiumPhoneNumber`.
+   - Contacts: `email` (work e-mail), `personalLinkedin` (the contact's public LinkedIn profile URL; NOT `linkedinUrl`, which is the account-level value), `salutation`, `phoneNumber` (work phone), `premiumPhoneNumber` (business mobile: direct dial or company mobile).
    - Accounts: `revenue`, `industry`, `employees`, `linkedinUrl`, `hqPhone`, …
    - Anything else is a custom type (`boolean`, `singleChoice`, `multipleChoice`, `integer`, `entity`, `url`, `date`, `jobtitle`, …) and needs a `question` + `header_name`; for accounts include `{company_name}` and `{domain}` in the question.
    - Custom company questions can cover SAP usage, ISO 13485 certification or current hiring.

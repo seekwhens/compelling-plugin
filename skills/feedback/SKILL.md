@@ -16,7 +16,7 @@ Before filing anything, collect (from the conversation, not by re-running paid t
 - The `list_id` / `question_id` involved, if any.
 - Which AI client the user is working in (for example ChatGPT, Codex, Cursor).
 
-**Never include credentials, tokens, or personal contact data (emails, phone numbers) in a report.**
+**Never include credentials, tokens, or contact data (e-mail addresses, phone numbers) in a report.**
 
 ## Channels
 

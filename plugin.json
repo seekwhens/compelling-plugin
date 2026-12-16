@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "compelling",
-  "version": "0.3.20",
+  "version": "0.3.21",
   "description": "Build B2B target lists from your own criteria, find decision-makers and rank accounts by fit.",
   "author": {
     "name": "Compelling",
@@ -70,7 +70,7 @@
               "description": "Identify the connected workspace",
               "prompt": "Which Compelling workspace am I connected to?",
               "tools_triggered": "compelling_get_workspace",
-              "expected_behavior": "Report the workspace name Compelling Review without exposing authentication tokens or unrelated personal information."
+              "expected_behavior": "Report the workspace name Compelling Review without exposing authentication tokens or unrelated account data."
             },
             {
               "description": "Discover workspace lists",
