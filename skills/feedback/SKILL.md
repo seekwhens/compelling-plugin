@@ -1,6 +1,6 @@
 ---
 name: feedback
-description: Report a bug, rough edge, or feature request for Compelling or this plugin. Use when a Compelling tool call fails unexpectedly, returns wrong data, or the user says they want to report a problem or give feedback about Compelling.
+description: Report a bug, rough edge, or feature request for Compelling or this plugin. Use when a Compelling tool call fails unexpectedly, returns wrong data or had to be worked around, or the user says they want to report a problem or give feedback about Compelling.
 ---
 
 # Send feedback about Compelling
@@ -20,8 +20,13 @@ Before filing anything, collect (from the conversation, not by re-running paid t
 
 ## Channels
 
-- **Plugin or MCP issues** (tool errors, schema problems, skill gaps): open a GitHub issue at
-  https://github.com/seekwhens/compelling-plugin/issues — draft the title and body for the user,
+- **Problems with a Compelling tool** (a tool failed, returned wrong or unusable data, a
+  description or error message did not say what to do, or something the user needed cannot be
+  done): send a report with `compelling_send_feedback`. Show the user the summary and details
+  first and send it only after they agree. If the tool is not available in this client, use the
+  GitHub channel below.
+- **Plugin issues** (skill gaps, install or manifest problems): open a GitHub issue at
+  https://github.com/seekwhens/compelling-plugin/issues. Draft the title and body for the user,
   then let them review before anything is posted.
 - **Product issues or account questions** (credits, billing, data quality, workspace access):
   point the user to the in-app support chat at https://app.compelling.ai (bottom-right beacon)
