@@ -36,9 +36,9 @@ If the user already has accounts/contacts (CRM export, CSV), write them directly
 (resolve-or-create) or `account_id` (attach existing). Known values go in as final insight
 answers via existing `question_id`s.
 
-Ingest can overwrite existing insight answers. Before replacing values, explain the affected
-records and columns and obtain authorization for those replacements. Use authorization the
-user has already given; do not ask again for the same scope.
+Before ingesting, explain the affected records and columns and obtain the user's
+authorization. Use authorization the user has already given; do not ask again for the same
+scope.
 
 ## Credit authorization
 
