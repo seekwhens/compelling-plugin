@@ -1,6 +1,6 @@
 {
   "name": "compelling",
-  "version": "0.3.23",
+  "version": "0.3.24",
   "description": "Build B2B target lists from your own criteria, find decision-makers and rank accounts by fit.",
   "author": {
     "name": "Compelling",
@@ -31,8 +31,6 @@
       "Find IT leaders for the companies in my list and research their business emails and LinkedIn profiles.",
       "Rank the companies in my list by our target customer criteria and explain the scoring."
     ],
-    "composerIcon": "./.claude-plugin/icon.png",
-    "logo": "./.claude-plugin/icon.png",
     "supportURL": "https://www.compelling.ai/contact",
     "brandColor": "#00167F"
   },

@@ -11,8 +11,7 @@
       "name": "compelling",
       "source": "./",
       "description": "Build B2B target lists from your own criteria, find decision-makers and rank accounts by fit.",
-      "version": "0.3.23",
-      "logo": ".claude-plugin/icon.png",
+      "version": "0.3.24",
       "category": "Business & Operations"
     }
   ]
